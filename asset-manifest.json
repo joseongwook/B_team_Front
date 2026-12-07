@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/B_team_Front/static/css/main.22a0a4fb.css",
+    "main.css": "/B_team_Front/static/css/main.f3452cd9.css",
     "main.js": "/B_team_Front/static/js/main.07c7e992.js",
     "static/media/sale_food_img05.jpg": "/B_team_Front/static/media/sale_food_img05.6b4a1b3791b6976f7991.jpg",
     "static/media/login_qr.png": "/B_team_Front/static/media/login_qr.ce2ccf2e016b147c3e02.png",
@@ -82,11 +82,11 @@
     "static/media/mypage_menu_icon_5.svg": "/B_team_Front/static/media/mypage_menu_icon_5.0a3ef1eae6d25ccb30d8dce476a727ff.svg",
     "static/media/mypage_menu_icon_4.svg": "/B_team_Front/static/media/mypage_menu_icon_4.5b4adc41499a511b3e319ee66d04a2b8.svg",
     "static/media/all_menu.svg": "/B_team_Front/static/media/all_menu.95d23a7bf4a6529c0e5c5925221a9da8.svg",
-    "main.22a0a4fb.css.map": "/B_team_Front/static/css/main.22a0a4fb.css.map",
+    "main.f3452cd9.css.map": "/B_team_Front/static/css/main.f3452cd9.css.map",
     "main.07c7e992.js.map": "/B_team_Front/static/js/main.07c7e992.js.map"
   },
   "entrypoints": [
-    "static/css/main.22a0a4fb.css",
+    "static/css/main.f3452cd9.css",
     "static/js/main.07c7e992.js"
   ]
 }
