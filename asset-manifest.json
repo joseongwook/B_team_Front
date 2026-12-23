@@ -1,12 +1,10 @@
 {
   "files": {
-    "main.css": "/B_team_Front/static/css/main.66b8aace.css",
-    "main.js": "/B_team_Front/static/js/main.50e84306.js",
-    "static/media/bg_join_member_green.svg": "/B_team_Front/static/media/bg_join_member_green.050f726b5da849322bb8f3b9d93ff5db.svg",
+    "main.css": "/B_team_Front/static/css/main.a39f2586.css",
+    "main.js": "/B_team_Front/static/js/main.48c8ca2c.js",
     "static/media/main_slide_img07.png": "/B_team_Front/static/media/main_slide_img07.2f1f58f79f009cefd41b.png",
     "static/media/main_slide_img08.png": "/B_team_Front/static/media/main_slide_img08.a672914eee22497398fe.png",
     "static/media/sale_food_img05.jpg": "/B_team_Front/static/media/sale_food_img05.6b4a1b3791b6976f7991.jpg",
-    "static/media/bg_join_member_blue.svg": "/B_team_Front/static/media/bg_join_member_blue.ae62fa3c0467c0bb49be88f842ac7946.svg",
     "static/media/login_qr.png": "/B_team_Front/static/media/login_qr.ce2ccf2e016b147c3e02.png",
     "static/media/sale_food_img04.jpg": "/B_team_Front/static/media/sale_food_img04.b4f622969a67fa91fdea.jpg",
     "static/media/GmarketSansMedium.otf": "/B_team_Front/static/media/GmarketSansMedium.3b975ddd58dcbe363ee5.otf",
@@ -21,8 +19,10 @@
     "static/media/main_slide_img03.jpg": "/B_team_Front/static/media/main_slide_img03.3d058facb9e0c7ded994.jpg",
     "static/media/main_slide_img01.jpg": "/B_team_Front/static/media/main_slide_img01.4d70c4c8e7f309bb1d43.jpg",
     "static/media/main_slide_img02.jpg": "/B_team_Front/static/media/main_slide_img02.38bdb118562d786d623a.jpg",
+    "static/media/bg_join_member_green.png": "/B_team_Front/static/media/bg_join_member_green.39b4a45c8ea06f087a37.png",
     "static/media/special_slae_img04.png": "/B_team_Front/static/media/special_slae_img04.b435c73bde7f17447e2d.png",
     "static/media/promotion_banner_img02.jpg": "/B_team_Front/static/media/promotion_banner_img02.adf184fb2a7bbf5ca470.jpg",
+    "static/media/bg_join_member_blue.png": "/B_team_Front/static/media/bg_join_member_blue.178935a67436ae10313c.png",
     "static/media/special_slae_img01.png": "/B_team_Front/static/media/special_slae_img01.e789450f20b779c7b1a3.png",
     "static/media/sale_beauty_img07.jpg": "/B_team_Front/static/media/sale_beauty_img07.e970483017783aba38e6.jpg",
     "static/media/special_slae_img03.png": "/B_team_Front/static/media/special_slae_img03.883c5b216a3f1a45ce3c.png",
@@ -189,13 +189,14 @@
     "static/media/m_bussiness_icon.svg": "/B_team_Front/static/media/m_bussiness_icon.a8eba820cb7f92dcef2b00a5fd9e1d4c.svg",
     "static/media/mypage_menu_icon_4.svg": "/B_team_Front/static/media/mypage_menu_icon_4.5b4adc41499a511b3e319ee66d04a2b8.svg",
     "static/media/view2.svg": "/B_team_Front/static/media/view2.a985fc988148e00c60e2f6b83f469ac0.svg",
+    "static/media/user-check.svg": "/B_team_Front/static/media/user-check.f50841db8a7a3f91942b15cfe3abfeb7.svg",
     "static/media/close_icon.svg": "/B_team_Front/static/media/close_icon.8bde997d0be10f5ca358f09eb4704cc2.svg",
     "static/media/all_menu.svg": "/B_team_Front/static/media/all_menu.95d23a7bf4a6529c0e5c5925221a9da8.svg",
-    "main.66b8aace.css.map": "/B_team_Front/static/css/main.66b8aace.css.map",
-    "main.50e84306.js.map": "/B_team_Front/static/js/main.50e84306.js.map"
+    "main.a39f2586.css.map": "/B_team_Front/static/css/main.a39f2586.css.map",
+    "main.48c8ca2c.js.map": "/B_team_Front/static/js/main.48c8ca2c.js.map"
   },
   "entrypoints": [
-    "static/css/main.66b8aace.css",
-    "static/js/main.50e84306.js"
+    "static/css/main.a39f2586.css",
+    "static/js/main.48c8ca2c.js"
   ]
 }
