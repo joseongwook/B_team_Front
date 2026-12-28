@@ -1,10 +1,11 @@
 {
   "files": {
-    "main.css": "/B_team_Front/static/css/main.c4b958eb.css",
-    "main.js": "/B_team_Front/static/js/main.1bd1e9aa.js",
+    "main.css": "/B_team_Front/static/css/main.2d04814f.css",
+    "main.js": "/B_team_Front/static/js/main.5fe39be6.js",
     "static/media/main_slide_img07.png": "/B_team_Front/static/media/main_slide_img07.2f1f58f79f009cefd41b.png",
     "static/media/main_slide_img08.png": "/B_team_Front/static/media/main_slide_img08.a672914eee22497398fe.png",
     "static/media/sale_food_img05.jpg": "/B_team_Front/static/media/sale_food_img05.6b4a1b3791b6976f7991.jpg",
+    "static/media/login_qr.png": "/B_team_Front/static/media/login_qr.ce2ccf2e016b147c3e02.png",
     "static/media/sale_food_img04.jpg": "/B_team_Front/static/media/sale_food_img04.b4f622969a67fa91fdea.jpg",
     "static/media/GmarketSansMedium.otf": "/B_team_Front/static/media/GmarketSansMedium.3b975ddd58dcbe363ee5.otf",
     "static/media/sale_food_img07.jpg": "/B_team_Front/static/media/sale_food_img07.82d576220fe3ea1e605b.jpg",
@@ -188,11 +189,11 @@
     "static/media/user-check.svg": "/B_team_Front/static/media/user-check.f50841db8a7a3f91942b15cfe3abfeb7.svg",
     "static/media/close_icon.svg": "/B_team_Front/static/media/close_icon.8bde997d0be10f5ca358f09eb4704cc2.svg",
     "static/media/all_menu.svg": "/B_team_Front/static/media/all_menu.95d23a7bf4a6529c0e5c5925221a9da8.svg",
-    "main.c4b958eb.css.map": "/B_team_Front/static/css/main.c4b958eb.css.map",
-    "main.1bd1e9aa.js.map": "/B_team_Front/static/js/main.1bd1e9aa.js.map"
+    "main.2d04814f.css.map": "/B_team_Front/static/css/main.2d04814f.css.map",
+    "main.5fe39be6.js.map": "/B_team_Front/static/js/main.5fe39be6.js.map"
   },
   "entrypoints": [
-    "static/css/main.c4b958eb.css",
-    "static/js/main.1bd1e9aa.js"
+    "static/css/main.2d04814f.css",
+    "static/js/main.5fe39be6.js"
   ]
 }
